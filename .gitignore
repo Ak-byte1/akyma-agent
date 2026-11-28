@@ -1,0 +1,17 @@
+# Секреты (токены и ключи)
+.env
+
+# База данных
+*.db
+data/
+
+# Python мусор
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Кэш
+.pytest_cache/
