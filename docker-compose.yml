@@ -1,0 +1,9 @@
+services:
+  zero-two:
+    build: .
+    container_name: zero-two-agent
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    working_dir: /app
